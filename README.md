@@ -3,7 +3,10 @@
 Auto-discovers fast public SearXNG instances from [searx.space](https://searx.space/), rotates through them for each search, and blacklists any instance that returns HTTP 429 for 1 hour. Instance list refreshes every 48 hours.
 
 **No API keys needed.** No self-hosted SearXNG instance required.
+ 
+<img width="1902" height="951" alt="{35F49CDE-0604-4A99-836E-423E3DB9D365}" src="https://github.com/user-attachments/assets/af0853df-e361-4166-98e6-640e90751887" />
 
+ 
 ## How it works
 
 1. On first load, fetches `https://searx.space/data/instances.json`
