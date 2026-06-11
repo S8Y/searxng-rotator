@@ -1,0 +1,90 @@
+{
+  "instances": [
+    {
+      "url": "https://searxng.website/",
+      "median_ms": 366.0,
+      "success_pct": 100.0,
+      "version": "2026.6.11+103b95d46"
+    },
+    {
+      "url": "https://search.ctq.ro/",
+      "median_ms": 385.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://priv.au/",
+      "median_ms": 387.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://searxng.wuemeli.com/",
+      "median_ms": 459.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://searx.rhscz.eu/",
+      "median_ms": 522.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://search.inetol.net/",
+      "median_ms": 527.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://search.internetsucks.net/",
+      "median_ms": 545.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://search.ononoki.org/",
+      "median_ms": 574.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://search.undertale.uk/",
+      "median_ms": 590.0,
+      "success_pct": 100.0,
+      "version": "2026.05.16+dce3bb69"
+    },
+    {
+      "url": "https://kantan.cat/",
+      "median_ms": 664.0,
+      "success_pct": 100.0,
+      "version": "2026.6.9+709131135"
+    },
+    {
+      "url": "https://searxng.gr/",
+      "median_ms": 734.0,
+      "success_pct": 100.0,
+      "version": "2026.6.2+e964708c0"
+    },
+    {
+      "url": "https://searx.sev.monster/",
+      "median_ms": 760.0,
+      "success_pct": 100.0,
+      "version": "2026.6.7+70de3cc56"
+    },
+    {
+      "url": "http://ls67zxncmcqgn2vg74ckcwxgu5p3e5mf2khues3egkumhcqtbsg4kqyd.onion/",
+      "median_ms": 800.0,
+      "success_pct": 100.0,
+      "version": "2026.6.10+de03f4eb1"
+    },
+    {
+      "url": "https://searxng.shreven.org/",
+      "median_ms": 932.0,
+      "success_pct": 100.0,
+      "version": "2026.6.8+f3fab143b"
+    }
+  ],
+  "last_refresh": 1781164937.9726646,
+  "blacklist": {}
+}

@@ -1,0 +1,7 @@
+name: searxng-rotator
+version: 1.0.0
+description: "SearXNG rotator — fetches public instances from searx.space, filters for fast Google response times, rotates through them, and blacklists on 429. No SEARXNG_URL needed."
+author: custom
+kind: backend
+provides_web_providers:
+  - searxng-rotator
